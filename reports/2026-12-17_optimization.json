@@ -1,13 +1,13 @@
 {
   "date": "2026-12-17",
-  "run_time_ist": "2026-12-17 01:37:17",
+  "run_time_ist": "2026-12-17 22:31:50",
   "regime": {
     "regime": "trending_down",
-    "nifty_direction": "-0.1%",
+    "nifty_direction": "-0.2%",
     "adx": 25.0,
     "vix": 14.2,
     "best_strategy": "Supply & Demand Zones",
-    "description": "ADX=25.0 strong downtrend (Nifty -0.1%). Focus on supply zones aligned with trend."
+    "description": "ADX=25.0 strong downtrend (Nifty -0.2%). Focus on supply zones aligned with trend."
   },
   "symbols_tested": 48,
   "combos_tested": 27,
@@ -19,12 +19,12 @@
         "rr_ratio": 2.0,
         "max_base_candles": 3
       },
-      "triggers": 2,
-      "wins": 1,
-      "losses": 1,
-      "win_rate": 50.0,
-      "total_pnl": 9.03,
-      "profit_factor": 9.03
+      "triggers": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "total_pnl": 0.0,
+      "profit_factor": 0.0
     },
     {
       "strategy": "Supply & Demand Zones",
@@ -33,12 +33,12 @@
         "rr_ratio": 2.0,
         "max_base_candles": 4
       },
-      "triggers": 2,
-      "wins": 1,
-      "losses": 1,
-      "win_rate": 50.0,
-      "total_pnl": 9.03,
-      "profit_factor": 9.03
+      "triggers": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "total_pnl": 0.0,
+      "profit_factor": 0.0
     },
     {
       "strategy": "Supply & Demand Zones",
@@ -47,12 +47,12 @@
         "rr_ratio": 2.0,
         "max_base_candles": 5
       },
-      "triggers": 2,
-      "wins": 1,
-      "losses": 1,
-      "win_rate": 50.0,
-      "total_pnl": 9.03,
-      "profit_factor": 9.03
+      "triggers": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "total_pnl": 0.0,
+      "profit_factor": 0.0
     },
     {
       "strategy": "Supply & Demand Zones",
@@ -61,12 +61,12 @@
         "rr_ratio": 2.5,
         "max_base_candles": 3
       },
-      "triggers": 2,
-      "wins": 1,
-      "losses": 1,
-      "win_rate": 50.0,
-      "total_pnl": 9.03,
-      "profit_factor": 9.03
+      "triggers": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "total_pnl": 0.0,
+      "profit_factor": 0.0
     },
     {
       "strategy": "Supply & Demand Zones",
@@ -75,12 +75,12 @@
         "rr_ratio": 2.5,
         "max_base_candles": 4
       },
-      "triggers": 2,
-      "wins": 1,
-      "losses": 1,
-      "win_rate": 50.0,
-      "total_pnl": 9.03,
-      "profit_factor": 9.03
+      "triggers": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "total_pnl": 0.0,
+      "profit_factor": 0.0
     },
     {
       "strategy": "Supply & Demand Zones",
@@ -89,12 +89,12 @@
         "rr_ratio": 2.5,
         "max_base_candles": 5
       },
-      "triggers": 2,
-      "wins": 1,
-      "losses": 1,
-      "win_rate": 50.0,
-      "total_pnl": 9.03,
-      "profit_factor": 9.03
+      "triggers": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "total_pnl": 0.0,
+      "profit_factor": 0.0
     },
     {
       "strategy": "Supply & Demand Zones",
@@ -103,12 +103,12 @@
         "rr_ratio": 3.0,
         "max_base_candles": 3
       },
-      "triggers": 2,
-      "wins": 1,
-      "losses": 1,
-      "win_rate": 50.0,
-      "total_pnl": 9.03,
-      "profit_factor": 9.03
+      "triggers": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "total_pnl": 0.0,
+      "profit_factor": 0.0
     },
     {
       "strategy": "Supply & Demand Zones",
@@ -117,12 +117,12 @@
         "rr_ratio": 3.0,
         "max_base_candles": 4
       },
-      "triggers": 2,
-      "wins": 1,
-      "losses": 1,
-      "win_rate": 50.0,
-      "total_pnl": 9.03,
-      "profit_factor": 9.03
+      "triggers": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "total_pnl": 0.0,
+      "profit_factor": 0.0
     },
     {
       "strategy": "Supply & Demand Zones",
@@ -131,12 +131,12 @@
         "rr_ratio": 3.0,
         "max_base_candles": 5
       },
-      "triggers": 2,
-      "wins": 1,
-      "losses": 1,
-      "win_rate": 50.0,
-      "total_pnl": 9.03,
-      "profit_factor": 9.03
+      "triggers": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "total_pnl": 0.0,
+      "profit_factor": 0.0
     },
     {
       "strategy": "Supply & Demand Zones",
@@ -145,12 +145,12 @@
         "rr_ratio": 2.0,
         "max_base_candles": 3
       },
-      "triggers": 2,
-      "wins": 1,
-      "losses": 1,
-      "win_rate": 50.0,
-      "total_pnl": 9.03,
-      "profit_factor": 9.03
+      "triggers": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "total_pnl": 0.0,
+      "profit_factor": 0.0
     },
     {
       "strategy": "Supply & Demand Zones",
@@ -159,12 +159,12 @@
         "rr_ratio": 2.0,
         "max_base_candles": 4
       },
-      "triggers": 2,
-      "wins": 1,
-      "losses": 1,
-      "win_rate": 50.0,
-      "total_pnl": 9.03,
-      "profit_factor": 9.03
+      "triggers": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "total_pnl": 0.0,
+      "profit_factor": 0.0
     },
     {
       "strategy": "Supply & Demand Zones",
@@ -173,12 +173,12 @@
         "rr_ratio": 2.0,
         "max_base_candles": 5
       },
-      "triggers": 2,
-      "wins": 1,
-      "losses": 1,
-      "win_rate": 50.0,
-      "total_pnl": 9.03,
-      "profit_factor": 9.03
+      "triggers": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "total_pnl": 0.0,
+      "profit_factor": 0.0
     },
     {
       "strategy": "Supply & Demand Zones",
@@ -187,12 +187,12 @@
         "rr_ratio": 2.5,
         "max_base_candles": 3
       },
-      "triggers": 2,
-      "wins": 1,
-      "losses": 1,
-      "win_rate": 50.0,
-      "total_pnl": 9.03,
-      "profit_factor": 9.03
+      "triggers": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "total_pnl": 0.0,
+      "profit_factor": 0.0
     },
     {
       "strategy": "Supply & Demand Zones",
@@ -201,12 +201,12 @@
         "rr_ratio": 2.5,
         "max_base_candles": 4
       },
-      "triggers": 2,
-      "wins": 1,
-      "losses": 1,
-      "win_rate": 50.0,
-      "total_pnl": 9.03,
-      "profit_factor": 9.03
+      "triggers": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "total_pnl": 0.0,
+      "profit_factor": 0.0
     },
     {
       "strategy": "Supply & Demand Zones",
@@ -215,12 +215,12 @@
         "rr_ratio": 2.5,
         "max_base_candles": 5
       },
-      "triggers": 2,
-      "wins": 1,
-      "losses": 1,
-      "win_rate": 50.0,
-      "total_pnl": 9.03,
-      "profit_factor": 9.03
+      "triggers": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "total_pnl": 0.0,
+      "profit_factor": 0.0
     },
     {
       "strategy": "Supply & Demand Zones",
@@ -229,12 +229,12 @@
         "rr_ratio": 3.0,
         "max_base_candles": 3
       },
-      "triggers": 2,
-      "wins": 1,
-      "losses": 1,
-      "win_rate": 50.0,
-      "total_pnl": 9.03,
-      "profit_factor": 9.03
+      "triggers": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "total_pnl": 0.0,
+      "profit_factor": 0.0
     },
     {
       "strategy": "Supply & Demand Zones",
@@ -243,12 +243,12 @@
         "rr_ratio": 3.0,
         "max_base_candles": 4
       },
-      "triggers": 2,
-      "wins": 1,
-      "losses": 1,
-      "win_rate": 50.0,
-      "total_pnl": 9.03,
-      "profit_factor": 9.03
+      "triggers": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "total_pnl": 0.0,
+      "profit_factor": 0.0
     },
     {
       "strategy": "Supply & Demand Zones",
@@ -257,12 +257,12 @@
         "rr_ratio": 3.0,
         "max_base_candles": 5
       },
-      "triggers": 2,
-      "wins": 1,
-      "losses": 1,
-      "win_rate": 50.0,
-      "total_pnl": 9.03,
-      "profit_factor": 9.03
+      "triggers": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "total_pnl": 0.0,
+      "profit_factor": 0.0
     },
     {
       "strategy": "Supply & Demand Zones",
@@ -271,12 +271,12 @@
         "rr_ratio": 2.0,
         "max_base_candles": 3
       },
-      "triggers": 2,
-      "wins": 1,
-      "losses": 1,
-      "win_rate": 50.0,
-      "total_pnl": 9.03,
-      "profit_factor": 9.03
+      "triggers": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "total_pnl": 0.0,
+      "profit_factor": 0.0
     },
     {
       "strategy": "Supply & Demand Zones",
@@ -285,12 +285,12 @@
         "rr_ratio": 2.0,
         "max_base_candles": 4
       },
-      "triggers": 2,
-      "wins": 1,
-      "losses": 1,
-      "win_rate": 50.0,
-      "total_pnl": 9.03,
-      "profit_factor": 9.03
+      "triggers": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "total_pnl": 0.0,
+      "profit_factor": 0.0
     },
     {
       "strategy": "Supply & Demand Zones",
@@ -299,12 +299,12 @@
         "rr_ratio": 2.0,
         "max_base_candles": 5
       },
-      "triggers": 2,
-      "wins": 1,
-      "losses": 1,
-      "win_rate": 50.0,
-      "total_pnl": 9.03,
-      "profit_factor": 9.03
+      "triggers": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "total_pnl": 0.0,
+      "profit_factor": 0.0
     },
     {
       "strategy": "Supply & Demand Zones",
@@ -313,12 +313,12 @@
         "rr_ratio": 2.5,
         "max_base_candles": 3
       },
-      "triggers": 2,
-      "wins": 1,
-      "losses": 1,
-      "win_rate": 50.0,
-      "total_pnl": 9.03,
-      "profit_factor": 9.03
+      "triggers": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "total_pnl": 0.0,
+      "profit_factor": 0.0
     },
     {
       "strategy": "Supply & Demand Zones",
@@ -327,12 +327,12 @@
         "rr_ratio": 2.5,
         "max_base_candles": 4
       },
-      "triggers": 2,
-      "wins": 1,
-      "losses": 1,
-      "win_rate": 50.0,
-      "total_pnl": 9.03,
-      "profit_factor": 9.03
+      "triggers": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "total_pnl": 0.0,
+      "profit_factor": 0.0
     },
     {
       "strategy": "Supply & Demand Zones",
@@ -341,12 +341,12 @@
         "rr_ratio": 2.5,
         "max_base_candles": 5
       },
-      "triggers": 2,
-      "wins": 1,
-      "losses": 1,
-      "win_rate": 50.0,
-      "total_pnl": 9.03,
-      "profit_factor": 9.03
+      "triggers": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "total_pnl": 0.0,
+      "profit_factor": 0.0
     },
     {
       "strategy": "Supply & Demand Zones",
@@ -355,12 +355,12 @@
         "rr_ratio": 3.0,
         "max_base_candles": 3
       },
-      "triggers": 2,
-      "wins": 1,
-      "losses": 1,
-      "win_rate": 50.0,
-      "total_pnl": 9.03,
-      "profit_factor": 9.03
+      "triggers": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "total_pnl": 0.0,
+      "profit_factor": 0.0
     },
     {
       "strategy": "Supply & Demand Zones",
@@ -369,12 +369,12 @@
         "rr_ratio": 3.0,
         "max_base_candles": 4
       },
-      "triggers": 2,
-      "wins": 1,
-      "losses": 1,
-      "win_rate": 50.0,
-      "total_pnl": 9.03,
-      "profit_factor": 9.03
+      "triggers": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "total_pnl": 0.0,
+      "profit_factor": 0.0
     },
     {
       "strategy": "Supply & Demand Zones",
@@ -383,12 +383,12 @@
         "rr_ratio": 3.0,
         "max_base_candles": 5
       },
-      "triggers": 2,
-      "wins": 1,
-      "losses": 1,
-      "win_rate": 50.0,
-      "total_pnl": 9.03,
-      "profit_factor": 9.03
+      "triggers": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "total_pnl": 0.0,
+      "profit_factor": 0.0
     }
   ],
   "claude_output": null,
