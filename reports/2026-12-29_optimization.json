@@ -1,13 +1,13 @@
 {
   "date": "2026-12-29",
-  "run_time_ist": "2026-12-29 02:47:35",
+  "run_time_ist": "2026-12-29 23:56:57",
   "regime": {
     "regime": "trending_down",
-    "nifty_direction": "-1.5%",
+    "nifty_direction": "-1.1%",
     "adx": 25.0,
-    "vix": 12.7,
+    "vix": 13.1,
     "best_strategy": "Supply & Demand Zones",
-    "description": "ADX=25.0 strong downtrend (Nifty -1.5%). Focus on supply zones aligned with trend."
+    "description": "ADX=25.0 strong downtrend (Nifty -1.1%). Focus on supply zones aligned with trend."
   },
   "symbols_tested": 48,
   "combos_tested": 27,
